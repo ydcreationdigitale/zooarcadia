@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoo Arcadia - Accueil</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#habitats">Habitats</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+
+    
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <div class="hero-content">
+            <h1>ZOO ARCADIA</h1>
+            <p>Découvrez un monde fascinant où la nature reprend ses droits. Plongez au cœur de trois écosystèmes uniques et rencontrez des centaines d'espèces extraordinaires.</p>
+            <a href="#habitats" class="hero-button">Découvrir nos Habitats</a>
+        </div>
+    </section>
+
+    <!-- Habitats Section -->
+    <section class="habitats-section" id="habitats">
+        <h2>Explorez nos Habitats</h2>
+        <div class="habitats-map">
+            <div class="habitat-card" onclick="openHabitat('savane')">
+                <div class="habitat-image savane"></div>
+                <div class="habitat-info">
+                    <h3>🦁 La Savane</h3>
+                    <p>Lions, girafes, zèbres et éléphants vous attendent.</p>
+                </div>
+            </div>
+            <div class="habitat-card" onclick="openHabitat('jungle')">
+                <div class="habitat-image jungle"></div>
+                <div class="habitat-info">
+                    <h3>🐆 La Jungle</h3>
+                    <p>Jaguar, singes, perroquets et tigres dans un décor luxuriant.</p>
+                </div>
+            </div>
+            <div class="habitat-card" onclick="openHabitat('marais')">
+                <div class="habitat-image marais"></div>
+                <div class="habitat-info">
+                    <h3>🐊 Les Marais</h3>
+                    <p>Crocodiles, flamants roses, tortues et hérons vous attendent.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+      <!-- Info Section -->
+    <section class="info-section">
+        <div class="info-container">
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.9916256937604!2d2.292292615674067!3d48.85837007928746!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66fec70fb1c8d%3A0x40b82c3688c9460!2sParis!5e0!3m2!1sen!2sfr!4v1234567890123" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="horaires">
+                <h3>📅 Horaires d'ouverture</h3>
+                <div class="horaires-grid">
+                    <div class="horaire-item">
+                        <strong>Lundi - Vendredi</strong>
+                        <span>9h00 - 18h00</span>
+                    </div>
+                    <div class="horaire-item">
+                        <strong>Samedi - Dimanche</strong>
+                        <span>9h00 - 20h00</span>
+                    </div>
+                    <div class="horaire-item">
+                        <strong>Jours fériés</strong>
+                        <span>10h00 - 19h00</span>
+                    </div>
+                    <div class="horaire-item" style="background: #e8f5e9;">
+                        <strong>📍 Adresse</strong>
+                        <span>123 Route de la Nature</span>
+                    </div>
+                    <div class="horaire-item" style="background: #e8f5e9;">
+                        <strong>📞 Téléphone</strong>
+                        <span>01 23 45 67 89</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Zoo Arcadia</h4>
+                <p>Un espace naturel dédié à la préservation de la biodiversité et à l'éducation environnementale.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Navigation</h4>
+                <p><a href="#accueil">Accueil</a></p>
+                <p><a href="#services">Services</a></p>
+                <p><a href="#habitats">Habitats</a></p>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>📧 contact@zooarcadia.fr</p>
+                <p>📞 01 23 45 67 89</p>
+                <p>📍 123 Route de la Nature</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Zoo Arcadia. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Footer -->
+    
+
+    <!-- Modal Habitat -->
+    <div id="habitatModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <div id="animalGrid" class="animal-grid"></div>
+        </div>
+    </div>
+
+    <!-- Gallery -->
+    <div id="gallery" class="gallery" onclick="closeGallery()">
+        <img id="galleryImage" class="gallery-image" src="" alt="Animal">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
